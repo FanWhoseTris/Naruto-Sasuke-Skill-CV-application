@@ -24,7 +24,6 @@ An interactive Computer Vision (CV) application powered by **MediaPipe** and **O
 ## 🛠️ Prerequisites & Installation
 
 ### Requirements
-* **Python 3.8+**
 * Webcam / Camera device
 
 ### Installation Steps
